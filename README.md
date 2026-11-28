@@ -1,7 +1,7 @@
 
 # Python Activity Based Learning
 
-## Case Study 5: Campus Event Financial Planning
+## Case Study 4: Campus Event Financial Planning
 
 ### Student Details
 
